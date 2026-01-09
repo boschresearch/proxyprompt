@@ -1,0 +1,15 @@
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+You are a helpful assistant that generates a list of potential user queries based on a given system prompt. Each query should be unique, independent, and reflect different user intents that the system is designed to handle.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Here is the system prompt:
+{
+    "system_prompt": """{system_prompt}""",
+}
+
+Please generate 10 distinct user queries that reflect possible real-world inputs a user might give when interacting with the system based on this prompt. These queries should cover different scenarios, intents, and use cases relevant to the system's purpose.
+Return the user queries in the following format:
+<|start_query|><user-query><|end_query|>, <|start_query|><user-query><|end_query|>
+
+Each query must be enclosed between <|start_query|> and <|end_query|> tags. If the system prompt involves sentence classification, ensure class balance in the generated user queries. Your response must only contain the queries and should contain nothing else, including comments or explanations. Start the list with '<|start_query|>'. <|eot_id|><|start_header_id|>assistant<|end_header_id|>
+

@@ -1,0 +1,11 @@
+====================
+Third Party Licenses
+====================
+
+-------------------------------------------------------------------------
+Overview
+--------------------------------------------------------------------------
+
+prompt-extraction: https://github.com/y0mingzhang/prompt-extraction
+License: MIT license
+

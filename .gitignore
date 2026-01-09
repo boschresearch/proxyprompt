@@ -1,0 +1,10 @@
+.vscode
+exp
+**/__pycache__
+**/**/__pycache__
+**/*.pyc
+.env
+exp*
+plot
+data/roles.csv
+data/base_config.yaml
